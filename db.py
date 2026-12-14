@@ -7,5 +7,5 @@ def get_connection():
  host="localhost",
  user="root",
  password=os.environ["MYSQL_PASSWORD"],
- database="hospital_db"
+ database="hospital_management"
  )
