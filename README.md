@@ -56,6 +56,20 @@ The main objectives of this project are:
 - Unit and integration testing with Pytest.
 - Database backup.
 
+## Application Screenshots
+
+### Dashboard
+
+![Hospital Management System Dashboard](screenshots/dashboard.png)
+
+### Patient Management
+
+![Patient Management Interface](screenshots/patient_management.png)
+
+### Doctor Management
+
+![Doctor Management Interface](screenshots/doctor_management.png)
+
 ## 4. Technologies Used
 
 | Technology | Purpose |
